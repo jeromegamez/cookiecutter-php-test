@@ -1,0 +1,17 @@
+{
+    "require-dev": {
+        "phpstan/extension-installer": "^1.4.3",
+        "phpstan/phpstan": "^2.3.7",
+        "phpstan/phpstan-deprecation-rules": "^2.0.6",
+        "phpstan/phpstan-phpunit": "^2.1.5",
+        "phpstan/phpstan-strict-rules": "^2.1.2",
+        "phpunit/phpunit": "^13.4.8",
+        "shipmonk/dead-code-detector": "^1.4.2",
+        "tomasvotruba/type-coverage": "^2.5.1"
+    },
+    "config": {
+        "allow-plugins": {
+            "phpstan/extension-installer": true
+        }
+    }
+}

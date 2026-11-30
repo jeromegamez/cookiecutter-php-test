@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+    - name: 🙋 Ask a question
+      url: https://github.com/jeromegamez/cookiecutter-php-test/discussions
+      about: Please use Discussions for questions and support requests.
+    - name: ❤️ Become a GitHub Sponsor
+      url: https://github.com/sponsors/jeromegamez
+      about: Support the continued maintenance of this project and support its maintainer by becoming a GitHub Sponsor.
